@@ -1,0 +1,52 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header {
+  margin-bottom: 1.5rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+#course-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+#course-list li {
+  padding: 0.75rem 1rem;
+  border: 2px solid steelblue;
+  background-color: lavender;
+  cursor: pointer;
+}
+
+#course-list li.done {
+  background-color: #d4edda;
+  border-color: seagreen;
+  color: gray;
+  text-decoration: line-through;
+}
+
+footer {
+  margin-top: 2rem;
+  text-align: center;
+  color: gray;
+}
+
+body.focus .hide-in-focus {
+  display: none;
+}
