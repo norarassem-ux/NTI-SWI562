@@ -1,0 +1,198 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 18px 25px;
+    font-family: "Times New Roman", serif;
+    color: #111;
+}
+
+
+/* HEADER */
+
+.header {
+    border: 1px solid #ccc;
+    padding: 20px 16px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.navigation {
+    display: flex;
+    gap: 32px;
+}
+
+.navigation a {
+    color: navy;
+    font-size: 16px;
+}
+
+
+/* TOPICS SECTION */
+
+.topics {
+    border: 1px solid #ccc;
+    padding: 20px 16px;
+    margin-top: 16px;
+}
+
+.topics h2 {
+    margin-bottom: 24px;
+}
+
+.topic-list {
+    display: flex;
+    gap: 8px;
+}
+
+.topic-list button {
+    background-color: white;
+    border: 1px solid #487fa5;
+    padding: 9px 15px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+/* MAIN CONTENT */
+
+.main-content {
+    display: grid;
+    grid-template-columns: 185px 1fr;
+    gap: 14px;
+    margin-top: 16px;
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    border: 1px solid #ccc;
+    padding: 20px 14px;
+}
+
+.sidebar h2 {
+    font-size: 21px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin-bottom: 8px;
+}
+
+
+/* COURSES SECTION */
+
+.courses {
+    border: 1px solid #ccc;
+    padding: 20px 14px;
+}
+
+.courses h2 {
+    font-size: 21px;
+    margin-top: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* COURSE GRID */
+
+.course-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 12px;
+}
+
+
+/* COURSE CARDS */
+
+.course-card {
+    border: 2px solid #487fa5;
+    background-color: #e7e6f8;
+    padding: 14px;
+    min-height: 122px;
+}
+
+.course-card h3 {
+    font-size: 16px;
+}
+
+.course-card p {
+    font-size: 14px;
+}
+
+.course-card.featured {
+    background-color: #4b85ad;
+    color: white;
+}
+
+
+/* FOOTER */
+
+.footer {
+    border: 1px solid #ccc;
+    margin-top: 16px;
+    padding: 12px;
+    text-align: center;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .topics {
+        display: none;
+    }
+
+    .main-content {
+        grid-template-columns: 185px 1fr;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navigation {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
